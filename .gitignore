@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.dart_tool/
+.flutter-plugins*
+.idea/
+.vscode/
+build/
+coverage/
+.tmp_pg_verify/
+.tmp_pg_verify.log
+*.iml
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/receipts/*
+!backend/storage/receipts/.gitkeep
