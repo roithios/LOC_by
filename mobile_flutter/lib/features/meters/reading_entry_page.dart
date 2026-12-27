@@ -173,20 +173,23 @@ class _ReadingEntryPageState extends ConsumerState<ReadingEntryPage> {
                   ),
                 ),
                 const SizedBox(height: 18),
-                Row(children: [
-                  Expanded(
-                      child: MetricCard(
-                          label: 'Consommation',
-                          value: kwh(consumption),
-                          icon: Icons.bolt_rounded,
-                          color: const Color(0xFF5B5CE2))),
-                  const SizedBox(width: 10),
-                  Expanded(
-                      child: MetricCard(
-                          label: 'Montant estimé',
-                          value: money(amount),
-                          icon: Icons.payments_outlined)),
-                ]),
+                SizedBox(
+                  height: 150,
+                  child: Row(children: [
+                    Expanded(
+                        child: MetricCard(
+                            label: 'Consommation',
+                            value: kwh(consumption),
+                            icon: Icons.bolt_rounded,
+                            color: const Color(0xFF5B5CE2))),
+                    const SizedBox(width: 10),
+                    Expanded(
+                        child: MetricCard(
+                            label: 'Montant estimé',
+                            value: money(amount),
+                            icon: Icons.payments_outlined)),
+                  ]),
+                ),
                 const SizedBox(height: 21),
                 OutlinedButton.icon(
                   onPressed: _submitting ? null : _capture,
