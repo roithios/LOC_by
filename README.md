@@ -1,4 +1,4 @@
-# CEET-CONNECT — Option Sous-Compteurs
+# LOC_by — Option Sous-Compteurs
 
 Solution complète de répartition des factures électriques d’une concession : API Node.js/PostgreSQL, application mobile Flutter/Riverpod et portail d’administration Angular.
 

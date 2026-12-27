@@ -1,4 +1,4 @@
-# CEET-CONNECT Mobile
+# LOC_by Mobile
 
 ```bash
 flutter pub get

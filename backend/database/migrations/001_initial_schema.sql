@@ -1,4 +1,4 @@
--- CEET-CONNECT - schéma PostgreSQL initial
+-- LOC_by - schéma PostgreSQL initial
 -- Exécuter avec : psql "$DATABASE_URL" -f database/migrations/001_initial_schema.sql
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";

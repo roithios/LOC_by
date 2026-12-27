@@ -81,18 +81,15 @@ class _AuthPageState extends ConsumerState<AuthPage> {
                       child: Column(
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
-                            Container(
-                              width: 58,
-                              height: 58,
-                              alignment: Alignment.center,
-                              decoration: BoxDecoration(
-                                  color: colors.primary,
-                                  borderRadius: BorderRadius.circular(18)),
-                              child: const Icon(Icons.bolt_rounded,
-                                  color: Colors.white, size: 34),
+                            Align(
+                              alignment: AlignmentDirectional.centerStart,
+                              child: Image.asset('assets/logo.png',
+                                  width: 64,
+                                  height: 64,
+                                  excludeFromSemantics: true),
                             ),
                             const SizedBox(height: 20),
-                            Text('CEET-CONNECT',
+                            Text('LOC_by',
                                 style: Theme.of(context)
                                     .textTheme
                                     .headlineSmall

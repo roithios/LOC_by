@@ -1,5 +1,5 @@
 name: ceet_connect_mobile
-description: Application mobile CEET-CONNECT de gestion des sous-compteurs.
+description: Application mobile LOC_by de gestion des sous-compteurs.
 publish_to: none
 version: 1.0.0+1
 
@@ -22,3 +22,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/logo.png

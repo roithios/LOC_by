@@ -12,10 +12,10 @@ import { User, UserRole } from '../models/models';
   template: `
     <main class="auth-layout">
       <section class="auth-intro">
-        <div class="logo-large">ϟ</div>
+        <img class="logo-large" src="logo.svg" alt="LOC_by" width="58" height="58">
         <p class="eyebrow">ÉNERGIE PARTAGÉE, GESTION SIMPLIFIÉE</p>
         <h1>Chaque kWh devient limpide.</h1>
-        <p>CEET-CONNECT permet aux concessions togolaises de répartir leurs consommations avec clarté et confiance.</p>
+        <p>LOC_by permet aux concessions togolaises de répartir leurs consommations avec clarté et confiance.</p>
         <div class="intro-stat"><strong>Index précis.</strong><span>Factures justes.</span></div>
       </section>
       <section class="auth-card-wrap">

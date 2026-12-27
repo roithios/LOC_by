@@ -10,7 +10,7 @@ import { AuthService } from './core/auth.service';
     @if (auth.user(); as user) {
       <header class="topbar">
         <a class="brand" [routerLink]="user.role === 'proprietaire' ? '/proprietaire' : '/locataire'">
-          <span class="brand-mark">ϟ</span><span>CEET-CONNECT</span>
+          <img class="brand-mark" src="logo.svg" alt="" width="32" height="32"><span>LOC_by</span>
         </a>
         <nav>
           @if (user.role === 'proprietaire') {

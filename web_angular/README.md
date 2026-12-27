@@ -1,4 +1,4 @@
-# CEET-CONNECT Web
+# LOC_by Web
 
 ```bash
 npm install
