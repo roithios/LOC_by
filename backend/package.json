@@ -2,12 +2,13 @@
   "name": "ceet-connect-api",
   "version": "1.0.0",
   "private": true,
-  "description": "API REST de gestion des sous-compteurs CEET-CONNECT",
+  "description": "API REST de gestion des sous-compteurs LOC_by",
   "main": "src/server.js",
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
     "check": "node --check src/server.js && node --check src/app.js",
+    "test": "node --test test/receipt.test.js",
     "test:integration": "node --test test/api.integration.test.js"
   },
   "dependencies": {
